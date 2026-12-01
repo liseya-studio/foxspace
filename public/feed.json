@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:36:28.222731+00:00",
+  "generatedAt": "2026-12-01T02:26:08.532495+00:00",
   "sources": [
     {
       "id": "telegram-bulotkaff",
@@ -7,8 +7,8 @@
       "title": "Telegram · @bulotkaff",
       "url": "https://t.me/bulotkaff",
       "status": "ok",
-      "message": "Загружено публикаций: 3",
-      "updatedAt": "2026-11-30T08:36:28.222731+00:00"
+      "message": "Загружено публикаций: 2",
+      "updatedAt": "2026-12-01T02:26:08.532495+00:00"
     },
     {
       "id": "vk-btsah",
@@ -21,51 +21,40 @@
   ],
   "posts": [
     {
+      "id": "telegram:bulotkaff/18941",
+      "sourceId": "telegram-bulotkaff",
+      "text": "#поймай_если_можешь@bulotkaff\n「 3/4 」\n☾\nAU, в котором Чонгук — огромный кролик-гибрид, который отчаянно хочет подружиться со своим соседом, а Юнги — маленький кот-гибрид, который считает своим священным долгом от него убегать.\nПроблема в том, что Чонгук слишком большой для кошачьих укрытий, Юнги слишком быстрый для его объятий, а у обоих слишком мало опыта в том, как правильно признаваться в симпатии.\n✦\n#kookyoon@bulotkaff\n#artau@bulotkaff\n#au@bulotkaff\n#miniau@bulotkaff",
+      "url": "https://t.me/bulotkaff/18941",
+      "date": "2026-11-30T10:18:06+00:00",
+      "images": [
+        "https://cdn4.telesco.pe/file/stJ0Q0mExp29g5TFruOZyedX_jsKLzaiMpmNEkhlreBwQfa_5MCR9t-fle_YAj5WuavNn7ZnYkO2tqSF7ChomIgC7hYGQORHhpKR6BHMGum_MZo00nCHog_96ijSkcKHRFbgmN3aP0krEZMoEMYhH9_0OXjiFavDDH_O-VU1u98wa2B_Es8ydRzxX1mJzB5eZ27TkLhvrsLbwmbo09I07V5WtE6alLtCn-JtV3ejFbhPR6lQT5GgjK0NL81-hgUzlfzKoN7zlbAijPUNAtXx1OK507qOc8RUlkbX6V4Xy7u3K_rWJqjKdMrshuySrlVoYsCH6mraj2oUyjI_LLwYEQ.jpg",
+        "https://cdn4.telesco.pe/file/lxwVoCggwqOD7Gx8v6VkBqFbYdOgRbvRAtq9cB6y1-VBTE4xwYdPl2pvjZsCreP1jpuD09bDgJ-wd9hEiZ67ejhyocR3lDLf9rbPTGEkd5IR5lvLod7cjJU56FqmySvHKBlJyBoPlKIuIMWrrkMXCYpssxOJ5Zvjgc8-z3u9ttSd_z555f7JYgxHnrHPLHllveFLYQ9ptF2Fiu8SGeNOtQtZ5cej7T3Xj1bUhMQHZc_F76RffO7ZVaxEA1eLCWBYkvF8laKA-qSjnfL8bM_BILdWY18_sqZtPBPTawQWHfbA4pF23JvxKYzmNF-UGjN-mNINx-4TVaN1OALzo-m8Og.jpg",
+        "https://cdn4.telesco.pe/file/T7eT_q22mtTykJMRo-hyEWlwDyECWH-qOA-B3u40txBG_n59YUFma3tSfa3hZiMCECHCsQMbhcdIzeTFQP5inHlWbNrHzUcHNN_vndcnAMqyufZtbIQZsTOOtaf7qNfCEtbTebrmwT6KE6SBuihdr-ErnNA-IlQP6kM81vr0sgLbba7RIvKn1pJGpTWqLyqF9qX-drh7bOeoTYEusXjT9aftEoI62hofzqY9OdfTfG5kUqxj3oTDtqc03HCXSS7BOQBKGXmzUFdd_kdUBhuAagIzPqQD5NrkfmIKnaOVkBX0z3N-nAwpbP1TQCdT_1FEpi9gi9qxZFZTcUY3rsBRDw.jpg",
+        "https://cdn4.telesco.pe/file/iG0VyI-DlGjGLHhcXB0lOIvrm4zjFI_xqhRL6KUHPpGaV1_3ypTTDnQVEhKUPr57W0uNTewAyELn0pgjPVQu2qpkrKENuXAH1BDnM0ZZILk5hR27cPcxhUvTdZZVM5MJ-UyTFHHQH25tYj5aw2ySKz_7XnCMopIJa_4j02fXBTO2a__-Q_DdIY7JhSCX2nYtDlL7XVaObotTbHE1X-3o8kp0fxi5i9rMR3pLg_yplM-Ncu0lAD1PzikSQe9SiURR0i9ay-tzG5e3vROQkCDQADjal-xmO8fIgEjIqCCFXb6BzwkBKHWfrbX2fjeaSfHYlS8DdzVTYPBpFrjqUa0Crg.jpg",
+        "https://cdn4.telesco.pe/file/iWjJskQP7mjGulq_s9xAuK5N7DmzwnoQBK5jm4cobDzcPNa2tIuR68KaPDARSrMXSBpPZVKg_FAzJXOfyOW5hx_ekF-wlQjEa92eekHI1AiHIFLz53r2oggfdbAT6txKCH7pwY4y03oShcjsTG57zmmCFQkWGsWSsTtglOFpwk2CKhiYnzzUb_FY4m4V5KCzscXz8ovWOOTrR80Rp_gUm-ncZDQMMK3NJnjlPpj834tL6MO5pjZmNoYmgWBInA7pb-600_Wd9Jm2FT182u4HLPEEgYOUTkHXvlIydNZY13dyH-mxixXyMa2jwoUPmO6egOIQ577bCLfZ9ir6nAewlg.jpg",
+        "https://cdn4.telesco.pe/file/SKmapZykPojQdvnwDwNMscDFi3hwQbDqufilUl50ENNodIqRaQ2yCPp0Unh9abDy31YZsSDIQYo1asRzaJy3rWQAc4qlCdS1yfqHistSSrEljFupfO71dKp8P7ewEDfjYWD9wazVgwbHWowyNFoLpSDAmBmV5GYeOrk_vS0UHSqLp-9NfXsdsaa67F4AJE-ySOrrCTdp0o4Y-S2sRGZGIfU3TCT51c5TAHn23fCI2vhM0uZ8bYafovVkRnTYL1rABOq7fRVBmEh3KWOAJWz7Y6Cb9_aOzAlq7077CedmAOr2FFx8xhjc_ddRwZLPUT6LRuUbmwgGk5MSaQEc5APv0g.jpg",
+        "https://cdn4.telesco.pe/file/FfZ8u0BRQzqxCrieIlQyv1teDR_M3e64F0rn842OUp7Cd7CsW_0m6ZzcIDzcB-c3J2OwFRE3IQB5YZiWPkMJnGhz3lCJF9j0QhHIS2nKH2wLmPZmDNFVvwk6HjlMn_kBhpdWXtrXfCaQyUU0Y3OrCY_V2-7uKa1cfYJpCg4c0H7PNqUjLBQjFV-ymMzrwbc8wRnesVpr_Is0c0qlvWB2wbPpPGcIuHD8fBK1BAoqwO3Tkm8OXTVtZpjLKwExnVDlvA9YtayTPDSwnWnii8GLT5l__MSIl3dLHmmPKsA3pIQW4RdWG04Dl9wlvvcStavGms9nytCqbjQXk0bnDcEVew.jpg",
+        "https://cdn4.telesco.pe/file/qkgmFcB7vfIL0gMzBnczQy4XgEXt14XDE14tVsJ4IwN7SWyH1VHBxuHZmLV4X_OllbnL_THMhp2v38LTnm5pFIDSkKTqpniEA44R9CRf70IR2Qd6_FhYsKIKRvhoCJduZ6bzyyQkXTmzvtvr1nh2dHoWN3Zi5qy44qKE_G--EZrdt9vOXO5xRfKeHY8mBtDQW1w0Xm90lYPMqIGOcGldAR8a6xD4RPNFN06BVW1zEB5TmYVHv96-yhe_oG_aFrnD3b96xRq_AO2_lQGzmFv8XRr_CI4AZ6Avae7AdCbzkYyxQqxrXJ1fVpWHngTYBt6ASPXi15lwlFZEg1tAbdGZ7A.jpg",
+        "https://cdn4.telesco.pe/file/RqofgCOUJ0EK_YA8ugsCU1-cWi-H1rBU677kzTehZrrJa5FRgj3ymvHxwYJSkmTTzvHHBMO1r4R4Fab4cbmg0Njh23dHOlzAOu-WTXz3jh6EmBXWhI99ECMK-jkZYIR1Q2JJUzdK0WPunVesM2RTPMcpY7onJDE_hakTqQGPkb6jcf-_A0E9WheUqHemEpmZr1B8x_rVrbp3cQ9zlHQGTEJaQ9pLqdl4MPruPAxmNIVM8JTFPsrwRqVfdScfvTIxs2iEeUdEIE3nI7KF4yKGh7Lxx87h4xTodt-VqelQXMWdHNZmvyzsnJbqJHU_ttB-BhpTicAcwh0nfguCqZdtkQ.jpg"
+      ]
+    },
+    {
       "id": "telegram:bulotkaff/18930",
       "sourceId": "telegram-bulotkaff",
       "text": "#winter_flower@bulotkaff\n「 19/? 」\n☾\nAU, в котором Чимин — студент-медик, только-только закончивший университет и по распределению попавший в глушь на северной границе страны. Чимин должен отработать в больнице вымирающей деревни два года, а после может возвращаться обратно в Пусан и попробовать получить место в большой клинике. Чимину тяжело даётся переезд в крохотный населённый пункт, к тому же, здесь намного холоднее, чем в Пусане, что совсем не радует. Житель побережья оказывается совсем не приспособленным к выживанию в горной местности, особенно зимой, и один раз Пак пробует вернуться из клиники в усилившуюся метель, но по дороге забредает не туда и падает с обрыва, приложившись головой.\n✦\n#jimsu@bulotkaff\n#artau@bulotkaff\n#au@bulotkaff",
       "url": "https://t.me/bulotkaff/18930",
       "date": "2026-11-29T11:10:46+00:00",
       "images": [
-        "https://cdn4.telesco.pe/file/I5FRjiTX8kHFkNexdRljV9pUyPaHB2HMrfLlPdMD6HlSJFoQ5iEzaee97SYzWgI83KU0_BD1fy82V3Y8cJ5heo29vJ3l7xGRxOpoaslz3BSITi93s46U97eAWJ0qse5TIWxgb0qO9d5zvhzyeKx4rkxrJ2SKlRlYCo9Za1bPX7POlxn-Xwc8wDpHnEM-cpTx6hNdwb_iFw2sXMaMtO_Z_auZpi3E33Typ7Ag3uyHkHwDwPzTRn_1TwyybcHTclZlexvllyKGY7yLAWzHyM64cgeWDkHxW59zy0P2TgVodgroxyhIb_-TSiIpzWCgMGdn2pDuzJa7P0mQhBquoQKRtA.jpg",
-        "https://cdn4.telesco.pe/file/sXqrKqxyG_eaNtUSBgELdNbhalJRXx79jxM9e-GndGf_IafWu5dIW0ZIERW5D018zdCQdkyMzYzvwMpuITXXDWhZVKjhxAs7dtlAGNL-C5DqL2raOSHJYDuenoUfa_rdanXDOFIGpL0Rm1hnSUx6YLIdGDhdVDoFVhUIuZswUBah19LVIa71jErRhpemKDTocSlrUfPr8Z60uBz-bsbt7DwSuyRPh9dTvjZ-9hohi9fBs3IyNudTkMfPrvCr7N37tyl3LcyoB8mjB4-s1TV-vGMU8EjyuUewoNme3We-X1cLSI66fBqQ1Wveh_h1qVjX3akHEwMMpUcjefGJGo6Jtg.jpg",
-        "https://cdn4.telesco.pe/file/KQZrWO4HdUYU7n7zLZAWB-yaKs4kYpk41JIm68rHgw5z6YQ7fwh7LPnMCyjNxIK58DUR5kv49AnpT3IUehD1eP0Jredcox6hBNzv6yfhQ8dFkmRq7B7kpJO03jd_HKP_bwoGIgSvxLPmCX7HtscrK2yXiyD8kv-j9jlJDD6mBICtxrP1XS3CH4Zh1VkbgbGqm6E4TuhMKNKmP2vP154BrlOhw5bdQ0_qMSwfDpU1d6dJy5se7eT-URrXz9XJiebnDCZf4AX63dyETD_lG3CjWt_Jij3DplcYpJW0oNBCrtIUPyliPX-AG1UIHMU7EZPi2S6ddOgWrGJZwLaRUbFGrw.jpg",
+        "https://cdn4.telesco.pe/file/oayW6ZNOY1nRDu4u3FNQ2fstwJv-pFJYIsrTBlh0FS3vtd6BRvPEAT0hERYL_BxYnAYB4WhkUDJzhTG0nF2QXJ-pWfTHll45Exp7bh8AuOoAd_T1XzoI5Uo60MNTNRtUtHVxosf15MpkLSUh5hFtU03VACuU4DaxxFUX7yDmX48zG93i6zxbRkjlU5sLprprzNz0BhuaynoXt_sq7pBvRcMZLqGTAJGk_-xtcy7sUfQLrTmisAKyA4fGX6-iOrcvZ7sPjGTpC_Zg-Pgl4qATFD3w8gY2CQ3W1ng5jaR6y-EI1EscNG_c_VVHZDN_-tKcegBVUxiMM950Pi8y3tI8uw.jpg",
+        "https://cdn4.telesco.pe/file/RbRHX0De3T1Af5YbYJsWnNRLLFmkKe-3Uh4yxKbmsKRg_wb2KsDbZdrs9cj0StxEk7kAmWMYs3Uhc1d0aSwO2BgXeelO5dS0kVDVyARMVBmxrsukqmDiFbvi2KvCAv9O0N9TEKS5YcQhtpIBLUyy4LcXKzGKYNrST2J5Qly46wCfP0n2xhvdbCJKGQYw4YW0iF0SjNRgXu-MFiNyEYKjfwEv215yHQ7IvIGMwDyfXFjddgf9L3e8bc7Zjs0etmRZHOW6NYEe2od-WVlRXvUQY7-NQQZhBUHhOHZn-wkLnzwZ78MwDDmniB_qZPCAH4OvTX7ojefx401iDQ1VKwgyaQ.jpg",
+        "https://cdn4.telesco.pe/file/Sms4qzEKSrBsLuphy1v15nsf3iZdMuU5D8gw6AAFP2ItFmCtjeBLe3If_FFSO0EYs_MEZ61wNDYPjKe_AK7kNecoc-jIWkPTUsfSoS4_oHRgIOMa0GXG24CXfJdqc1OnzgwJc5mddEHIsTS8207bWxoBiX2E8wXzvVHtAcvZwnqILNaaasx3_v7_ogsXOSG8T-4nBqnz6lrIbHyS_fzDF-vhxvGcQ4wR6bI5KoxXHANhSqEMLEls_yg76E-OG7txG4FKNce4guqoCGYTMtqMDDnX9Dg-aBNw1c3e57jwQtjy7wGptr2wdwBvod_sezCC2ccKwHFJImopxkJNpv45iQ.jpg",
         "https://cdn4.telesco.pe/file/XVdJAQm1pw-9B31MAruJP6KGaUxTTcI1PbtGxi6YDxbum_QeCMb3J9Gqit3dqxPfjhMNBXjxQVRnl5O128I_IpNuG0P1W5dtd5r6qQ5lvfSet50KolUvZxiPNNl2AhJrjXzGNK6eRLHNsdDIijeoJ75sQ_ZyS57VvPeszic9sAtQOBYRsbcADusG63cJzxyP1yQAM8aLe6H4uKH7tSzxltZHR-S3GrIJMnP6COuUr6IoGygEdacB_FhCRNbZYzu1Fj5ayqjnZUMP3KFs7HiWQti87cwCIf5QVfN3ixv-06cFWxPIDFqAezLwv72FtlxT0gO9e7D4ven5wPo633IZ2w.jpg",
         "https://cdn4.telesco.pe/file/WBCtz43EAL9zqKWaxr53ZLTvDQz-0A8K1U2Hnd7QjtpQ5ZVY59W3gI66QZL_wERII0rgDGV28X40iC8LN1X2pTK0i9DnXd4lGktQ6szp8zvxKXj3Y-U1LmFrCDLTaNo-Il7lhUghZPMWz_e1UF2s771ieBKt51klQVFw9odKGFesukRgSpN21svXqWe1eiAZB4XOB1pXz9RMKIQOjInucG91xllWJ2TcIiJTA6xtuzz0sjJ2-pzZA56QXKHFLpuFcuB4VbFJKjOOjDwK1Qqvr7FIjdvTDDjoO2N5jEJ4N1akLpvwximhAj7JQ9ClMz7CWkOdc4K8TvNIAI8PgavH9A.jpg",
         "https://cdn4.telesco.pe/file/DxD5k9L8l9SrWKMtJhC2EURpOeCX8pKhZcBWv4PyLmvvW_57Vvrhqb9yVfN_moKgB1qhNPo0fohBVbnEPj_rSuE4TIGd4y84z3K2zc0QQ0TgjDIQihUZBRUIg4MJos4dRJEnTSfFkAz3jYmSGh92-o_fRT__FlGzb6F_Jl7-ry2IlhnJuWhZTNbmMjRbesS8qkEDOkRSzjr1lOSfOdsV_D3DG2dgzKHWFK5U1yN_8xsqnhBTFMberke56BeTZp2mX8EmgiVPXpWOXV7jRQJ-t6yPCkIVmqSOAwfsn2S43ClXyEmUs9PsiMk4xjHJy3xhyzXZ5xG80rOFhfhAHPfD9w.jpg",
-        "https://cdn4.telesco.pe/file/HxQ4BQsjq3Is1yhn53RhhN6wuJezCa5rT2hoA0E1D-lyX7cFy2nzKvAHprP5J88z71sauTTFMXsm5rh1N0wjcrxcize4p2Stdn9o3hB8QI7tm7c4S6DyXOoWZVCBGJimjrHuL9K9727bnXIe_nFO-nlHCWFG6MYLB54N3XUH1ECJ1bUZlPh2WUx9G__4otDzoVUBzOTEOv4fCVjtagmlgruQu-F7G4xTch9OaVb8XMNj2Fbrymh3adoKAgw8dFh1BQ92FFkkHjJ4SU9zeNFGepRqNZm0niSsuqxhI5D8O-gUSPnaDYxbsUcubjQwajYD4ksf_yyLb4aCJ5a60NWxew.jpg",
+        "https://cdn4.telesco.pe/file/vxlLcuUlMTKiQVF0zOzONUQNmOlmfWJrSEdxrNik-vqtebUPvZWA1XiAiyKRpjyhycyvSWZZAsWLHjzLIiMdop3r0gwTZ6dCDl1W1aF562z36zKmX0wC5fyj9TMmaDtWT3h5sMSJrZcjojuyLFyKoW1veGbK7IRM-VghwladEotCrM07-Vq8Dy_7eYxzXB0CboFEs2XjOofb_iXB8WnZyyHHD9yGOjtuWv9sdAXgGVHP8nssYM9PeIDThF47wrP3ciAYOuvWxUUiNJTwS3TeoOiRjcGvqKQx0_ovEad2v0oKVtyXErIQ-HIUwPzeRqaGrI33k1_roVgfwMK68JJxUQ.jpg",
         "https://cdn4.telesco.pe/file/CTU6hWJl1dZLxBq4D54hCNsbw5iJvYzb2_nflgCUAgQ5vFO1U38CPsoVszT2liCCfK9FMdrF66iOIoanhx4VLlzLx4YMZWYHQIKmLsuBIXVZbZ_zHA5ZRWfP5f0Ly17Q48kIXRRLZyIKTwm9YaMp6igQT4oB0hDLMTC6htuLLeNNt-1XTNoJ1IVn7A8pZsYJPsMt_WZ1_6J-XT-NjNX0hhDEGvZRUvC0K5avDe1XOhF1Hbmxj6L4_ywgoGpee6ucdSL_V0hlz6LbZ-dbDHK1d8MXl2K82WM7AT-q44IWmJmA6X5L1lfIrML7uqs4qJq4ChDu5HS0vMVdzxK_i-ifEg.jpg",
         "https://cdn4.telesco.pe/file/iKRkXn5A9RESGmxpzu83O9V02Vwqpn__gAqxVViXrME41Zo7-RnOb3K6O53kqbyxgcvSSEx5pMc22aRXBODRQ8gi3COBmxIzWPz-mMdUhc0ZEKDMlzs6HJWG9Wm5nJ22qnPrLUqZW42x2W5gJOeXg0Wzxoxadv41eSn6AW9qcHqAumMBHwNQr8mhGwZWudhvNTK0I71YFN6DWd_jq_Kb2sZMeX42Evfw1FGMigiFiGlqFpwEec_9f1KGwN3e9GSquC3lRE7jYQsOtyk2na6MZLdlDaPr3q_2VIEAN5usG5onQh7_PV65eMuCbBOklD0pd9Je2EVxNUTGNl1BH2CubQ.jpg",
-        "https://cdn4.telesco.pe/file/TUBlQ7offRWfupw1ge9vshHYroEjWl_lSzEOsUTOTJt-yMOS4rwKOkjqLSp-dUKIqYbOe2C3_XDfcfP6-MvGRNdYsV222l4pyla5_0RoCHBXzhUCxY5XfYIrlT-xzPBQF9XaAwXSuK8oAFHBssjWLNxfMn-HQp6-HSMmRYbvVGjqz8UGJRgAb4IpFp6PqfCpwedSJCaoXN-X_5j9Vzbkihn7t_PZ2IpptAPeRzWbJ9pVdzttX2EBQkaikRW0goyLfiGu2xCWPavBtleFyTYVZlDRtkgOyEoQpLUUE5J3W8HkrIxgeatVHdprE672MTG-_ZAaQutWb2BcBBBpBfHNqg.jpg"
-      ]
-    },
-    {
-      "id": "telegram:bulotkaff/18926",
-      "sourceId": "telegram-bulotkaff",
-      "text": "#девочка_с_сюрпризом@bulotkaff\n[52.5]\nAU, в котором Юнги — жуткий бабник, который меняет девушек как перчатки, и с одной из последних ему не везёт. Она оказывается мстительной и сначала пытается портить Мину жизнь странными слухами, а затем в итоге платит ведьме, чтобы на парня наложили порчу, и он почувствовал на себе, каково это, оказаться брошенным и использованным. На следующее утро он просыпается в женском теле.\n#au@bulotkaff\n#jimsu@bulotkaff",
-      "url": "https://t.me/bulotkaff/18926",
-      "date": "2026-11-29T10:53:17+00:00",
-      "images": [
-        "https://cdn4.telesco.pe/file/W4FlFcW-utcNtZzGlHkTRnajb0EQnbUWB4NiAELPlTJ1zWP36sAHAAoWHA1swxfjx2fnd7BSbxOx2b2Syf7uoU86MKed5GfLz51AMouebkdgQlyVWJft63hJbCNFSe1x5kAJZleOI7ry98we6joM3fz8ut5DNCtLbN1AO-bG8IoXaabU3gRdm9hDkAZfMrcpsI09OQzoFgfyEcErzE7ATOhbS7Rew8dVVMKt3nDL7PGIHj6Fr_Lc-iOU6otQi4-pkzHjQzWvpUwRnLQR4unEgsHYQeL6VTIjIvnhfc0Ux0rnpqTPimYPlfEn9Cd-kcGDMhRK2pyHzdtznnA5bU4ylQ.jpg",
-        "https://cdn4.telesco.pe/file/OcnBf9aobPwrXzHaRB7z_mEbpogS0zHz0InoDbBDCR3_bCX6TdjZceWwb5fKZx6ym5uKrxgL5SWzU9W-x80krYwcvnxY4YZmtsstYDmI4Gty6c82QKT4MtFUAL3XbAXWK2k2d_n0t3SvvQoLd8JSSVG9DCvrgAPxMcJSmHfbEWjknae9fu0UHwmkQh01FKmulUPR13ks8oJ4r-44Tv6MqebFD0cwgvxNmL6mbTtYpUPpfL77hqxxFKn8TIRlbFEWZK6vAOIcOw-GGSex0KRVN8gHgfEtS9tglhRmBoy6aIkmJXBRnlvWUsEehInW29fASssVX13XlgiYqeHJSLSJFA.jpg",
-        "https://cdn4.telesco.pe/file/g9-UXagsQOh2gUox2kvK95jG41pLw8DIpUrc7mtH0MHnTiaPWfRUmTs1v2lisEcyLXgx9aqzntn7Q49_41OCWW1UEDkNJFCg2LYRxhPSsNrKm59BFM9RV516A9xOpupaiQNajtDa9aMTfC40N6WoNOnLDEiXbBP4IatUYdxJ5hAy4jrAi8rJ0DmxfN-K67D1s5hSuPR8jWEkgqRZH3F2sCHcpzVPR17_QDnUM6OnL4pjnfQGGM-sxPqZuFlkbhrtxag57Iia59S8vcQv7l2xzZuxw5GDaul514s-FslqO4LZmmEIiqM-JanBH-yIpWOWVlr_kXSVNCsPMeMVYAbnwA.jpg",
-        "https://cdn4.telesco.pe/file/UbIRY4E2tVELhLqoB8UDB_04Bn5NLRTVq67UO0wzu_QBeLgNdYTDFeoP8FieVD35ooM_Btp3uzjEXwGoD-vvOkh9bXjz9E1Wv59KtIJix1smham_ftpQsD9KPXeG-LQoJQRRjmAUUqIZKgIe-5CUC6xb3j3k6EySaUapQGA2R8_BmSgyBD_rJDgnkD7tw4CUgthxHcdKGIRKbuiD_MgLJMB6AVNTeEQZXwr3Ai1z1RBjm9o0-w1sUrKaPCzP3kV2fBOp6WzvxdtAbkZVA8mabL7poJlOYgkYWIPpH4Fn4QHl3bwRCSfOArpSrlQeoGn-uHXzsmRY72BK_1mk2_tzfQ.jpg"
-      ]
-    },
-    {
-      "id": "telegram:bulotkaff/18919",
-      "sourceId": "telegram-bulotkaff",
-      "text": "#девочка_с_сюрпризом@bulotkaff\n[52]\nAU, в котором Юнги — жуткий бабник, который меняет девушек как перчатки, и с одной из последних ему не везёт. Она оказывается мстительной и сначала пытается портить Мину жизнь странными слухами, а затем в итоге платит ведьме, чтобы на парня наложили порчу, и он почувствовал на себе, каково это, оказаться брошенным и использованным. На следующее утро он просыпается в женском теле.\n#au@bulotkaff\n#jimsu@bulotkaff",
-      "url": "https://t.me/bulotkaff/18919",
-      "date": "2026-11-29T10:51:50+00:00",
-      "images": [
-        "https://cdn4.telesco.pe/file/qMZo-3FfqEs1QlzpEoY7CpFWIi5LA9Ui-u3bkV6rgiAPMlaMnwxgAF6VVsZ9blJlOCqWIIl8H08WPyX2uqrAbMI0kcSyqMTEHwqyqDOZrnLPY1F0_b6CvgGAk9u_n4sDZSHgVlr4hC8hAL-6gOCC5L0g9PwJWsAPrwODdOTi-AEzherQY5f7yUOSAhLAuyVmhrptXNbnKpUwa5ewhjaHIr9HQfQDZ0h_aFbaPSerGLRCtjjRyy9VeHEAYokah39lVYA11vbxcLYgrtIL0-c_7jZ3BObOMg8sxPTezYBP86jHtfEPkTZoV_l46mnUVfdlKjKDb7sb7ENxOQXB0oz1og.jpg",
-        "https://cdn4.telesco.pe/file/hfohJ24vZqyD7I7SLJImYOajtzUfXPHqqwy4TFKWslhJGRIC1gMg4Gz-Hp8u6D6PsQqAMjgictQx38rzFuNJQ2WUtCE_Qf38JNtaEQIsIO7fTy3K7adGyoMwK9Rz98fZANB0rre3pmSL-FQ0Xq4Fj9DbzZC8clOUg8JZYqK3XXKhb2GyWz9Z29NEB8frXNjg1aVJOkIHb0mGnIIiDrkOFW-VyRRuFnjztWxkPHgGfthERVGg0yiFXCN92fBqFrFmljiIIyDGmRo7ButyXnFCATenSVMjV5OhMGrkPyb1w7Fwvxvd--_hgmghgp3lYzRmPDggY2AVrpy1A7s48GsjFw.jpg",
-        "https://cdn4.telesco.pe/file/uAfLygHA1XffDZLpXV-nhSUMgGidkA1q0lfN_WwKkmDVIKu73bcWQv7mm31tnfx0kWR0PTDxNKmqtXYA0BQ9jly1ieUWick55GTOkTl0FU8KRBfPbA-guE5P1o2cflR_3yzIb4pvgyF5aXp9UpU3l1bTQuCJdIjZ8H1fbCdwgyzxs3vbWv5EUb6DVmfpcumfN2PiG5lsdTcmsMfqRPKHAK9FCknn-z2V-T-yHbRMNQrUwgG-c6FYm_ahLsV3Nh2ECZnYzvYrtGvOzBrQYU0qCOJnhSqEjz303uCeOhevKD-Rue_7B5jYQ_ABd9WdDDoAI0BnuRHJu3bIPaZRxYSUbQ.jpg",
-        "https://cdn4.telesco.pe/file/hI81ahlLoQNmLWRepnWXS_HXr5Qd9hemVvOSplY2kNJl6xyrPX1TYqrv_8rkMlSx0lc1u4MEholhc6MIaZV-EAK92upgY2YpcLqQqvgEVEeTsuOS_TRr_CwtHiQ8l9fZzFjqiYQ08_6YH2VxymwPuCV78NR4F5VIYpYQHZIrDtmIA1h6RWqupGrLE1m4NhVY57b1VeuJjZnnscVKkq-92RJkdl_Ie0Q-ykSjV1jrlwccKA68N-HrV4z5-7rq8YyGhl344BrcWTOSPKfuUXhPYEQLHOuNvhQs-yHzQ8zvgNDN0ibgrUYOORoXOCGXk7IDQVI9MOpDToftQOjcjy_C5Q.jpg",
-        "https://cdn4.telesco.pe/file/gmhQV3gacm8qFy_CxdkYGyjJab8pbBCqGFhiLJNaOIu28fHLTeojHTuGGRgXJD6HIq_Qdt3WESBOozL4V31mbFev30hX_SVejKDGFIfk-s8P-4jdAL3a9I_ki9SadOXgzz9uWNyLP9vJgxyAsYNRH74XmUs97-yIip6_eMELSqUzuQNIfgX7aAthkxAhhg-N8ZJAyaxDj6UCXnSsLck0rtvxavuoE3FpbVF-yugPlbRBkjKAeA_HEPROGQ0APcJSvkdLNf__anva0vjSEZBiwXg3sFMJKjl5LYQb7QFNWWftg9zOoYCYKT27aUPGFNjZHARYHsMz9txVLHVZmM3ipg.jpg",
-        "https://cdn4.telesco.pe/file/m6xEA2K-FYRVrQJ37lCyL5529IUAacn4pj-wtYWJ0Rtd1I6TgJ8IyHKuKFOC4omuJMsxyJ47zbx_oM3aZZEKPdw805tpks3g5KowvVD8zPpS3pRrM3TZPw-Z3ilYREm1LjyUerQggnVgFcPwuAdqt2dA2I1Bh4a8wlc6_9slH3EZW8zJ2DbFH3c2qFVEmVzJs2uLj4tDvlkdT1kXVDnOBMDID7kmBXBLyr5nhfFSlNRApYn76m9QYG07eiGT8nEEzIDVdKI8PIAlFvNM0jzTjM0wc-RyHI3vT6M6PqoXoCR7WZoOkQtlkeF2SwbENLliNfZvLx-rBVVYbUMmYOxSEw.jpg",
-        "https://cdn4.telesco.pe/file/MVnVIwvKb0D5vimRNehFMA6NIJAR6Ru_LVzmr9vFiyIOm8nVH9ZGDJYXcNbjiqXNSnHUKvBsXjoIm4iIQZkr9mq2SNbFV370YcJmkMnwS9hB2ZdGFAtVRNVUsLUTdKeFIa_FkXsYs_VWHJSPNsJOXmYn74qhu1J0ydLh5haQ1kgxgn3vF5NJ5RoFWYGitvCMoEQBFJLKRikyFWDu3hS0pNtYq6ig2_Rl5Z3Npg3Ualw0R3WLgHsRKd9ELRAlt1P8PrUfFO6x5vexmP_peGqEFsyWdfhNiiuysrsH7l0bxSr5BHiWzgoK0V95W0lyM2b8Ali2MrfY-JVp77w92sgNiQ.jpg"
+        "https://cdn4.telesco.pe/file/k2z9XKKsO85_WzMzco1qX7WtjJ46OXgtBbLogijgrhAEdIuA-LWY2mEc_oJWRyWesBOVW0LAxPE19-Qk-y7TPmVp8Sj8_yN5uT3KsPQc2ZxOaqvtRFYGIZdBlt5ZsV3S7NxRp5uNF1xPuAw2ia9Mt-IbWamdbXcc5ub1NqOzfyhOg-ly5FY62Z8YkApz5wQsOKNXOn1T9DSjrFSZF-odfuZ80AbBTsqO6AUBkADqemg3zNCBaQtH0q0C4JiLBWbDq8CfQSVZp8fBDJi-2p_XG5HugyQJdBKveNGl08n3aPF7pd9aEZMJiQe8sCDPYLiH4R1rZe6ijKYJPAn790zd7g.jpg"
       ]
     }
   ]
