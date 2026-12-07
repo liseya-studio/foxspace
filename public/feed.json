@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:39:39.843351+00:00",
+  "generatedAt": "2026-12-07T08:27:26.810766+00:00",
   "sources": [
     {
       "id": "telegram-bulotkaff",
@@ -8,7 +8,7 @@
       "url": "https://t.me/bulotkaff",
       "status": "ok",
       "message": "Загружено публикаций: 3",
-      "updatedAt": "2026-12-06T20:39:39.843351+00:00"
+      "updatedAt": "2026-12-07T08:27:26.810766+00:00"
     },
     {
       "id": "vk-btsah",
@@ -40,14 +40,14 @@
       "url": "https://t.me/bulotkaff/19028",
       "date": "2026-12-06T05:32:27+00:00",
       "images": [
-        "https://cdn4.telesco.pe/file/Q1wiCjOp_gUnvIqR2vPRWJcandds-Qwn_TIxn1eJn8ZA0OJQKhLRXzvZ0wZ3ithZKlhoXKCG8ASYRd8rQpbMg3qNZypyaTvJ2zCFokYPbmYPN0I5PvuCyw_ha11vfemFM_IcCDssJwGWln709QjvsQ70R31KPzf2Kt239ChuqhsKIPtfkRuXVgQfjK7iycknXXTnhWK8O1kVVQJCk_Tw8IEXD8xaSqL061BOWHyRrPDo9Cwr9xHRdgWtZ36b9qZ_ZnT64UQtfWPmSDq6xJvXXPuuVs_wEuPhV-zGZydPTxfdD1935xJSVFWaGPWOyz8TARmhJgGc1YjUCsdATD8GkA.jpg",
-        "https://cdn4.telesco.pe/file/dCfQGvXQvxt9Fdy4rh8AXr2Hr65gmsAGuo2f109yM7RCwCEBZEnRB4z8HYE-xh9yZal1qIl7tQ3J9X9omke0pqVzccZLNIssQbQseXivlppj0emmuxWDd_JlPq0seDextti_Rqx7eTQQ41LmNMfM-G0XHthQVpY4UwGnsj2TDMlO1fBCg3fzo1oDlgi_N7A81d7pHfHlAg-E3PaU8d2YNzb63mfi8nAuf5bMgvDHNxOh935eZAmCA7TiSpU1hh2iFHZ1BjDl9MusvBDwGXKh79eO5-WbSYEin5RvCLhtKIFCSpojXHkTsTMyRxB2KCC0150qg763dKjWV2IAopC8rg.jpg",
-        "https://cdn4.telesco.pe/file/INvjPWu0VtNhtMqycPj3HRDC5Mwv5MjR89EFJXZZM8QUXoMY2kEd0Q0C_hSAOA_9EzOX_i0RjpEqeMEi7sQuraoi_VQgL8oCmsF0CgYvjINXwnPYoYet6-0spL0Gi03hBrMrKLBox3c0Xd5MgpX_48v3zlQW82gQA7t5Bmtdo6ibFoB4TasWFeTHoNcSPwfALEquMtt6pQ_aQ72zxlBVpRBEgqH7q1d2GKV08pJXIj9HErYTKkJqmmduDFM-5ljfVHQQ3L5OBJGE-k9wuGQocXmTcfp7JeaoeCD_sUTjyHsHiKw8ClyuDMovr-iogXmKDCwa__6BZpjAfk4ErR_3hQ.jpg",
-        "https://cdn4.telesco.pe/file/G2aupCXkyTT6Q_Fcoq9Y_q81NhE6tDHxHUGhO5uHsnicUUFfhA8dpb2oLNxm4X8vewAZMd5Umt2wn3WuRDhU0jIAQ-1lm9WkXnsMQ7ubCuY8PCNM8y4zbmGygCQ0UXijTnNtIBvLTUOHgCZgd_yN-wPzxSh6YmvVd4fBQEH49EIEW8FWs1G8tpIAnpDiz4BC_Ryf3gZ0XFeLY-oFtH0CE_l7sEcuKseBQU1-G6SN1uwH24QkI-14RAZfo151tCZe4GoBLBjF1cNMLZM0H3algc4Q_yEsJVRDN9jkEMy2ZWvlDdyGETYD-gEBXiE7ZVMkbaVsbD0oi7LpVO14aBXX5g.jpg",
-        "https://cdn4.telesco.pe/file/rdhNd04CEZ7155lCjbzpdJL4Lspl5DfmIn-otvvEsPkDTfpgdASsSLNhq5JjIG2R4vzK0J3U7J80hzoeimP2idHcjLorpUTmBMxLt9Vr1QQMA6PQQdb2VAZsq1LUMgPOE8y7KBgwg0Uc90CSgNE_XTuyYiJuJSsfH_YMivSpQCUmhg9iw2mBGLe20qGq-984VHymXvd_LdomcnGgf7IEg76bdmVaANbOknMGE1PsxhMK_YfrFth6zAUV7zobNWqYGUwvo7Q3gOBLyCXB1ECoY3BlLGfNDM2kWLsgJ_HVbmKtkcnRU2-WLWuiUqkaUorQI7Q3Klfnj6scqYMxXZs0ug.jpg",
-        "https://cdn4.telesco.pe/file/oHmjYID2N6e2KmhAnv715zy3iGhDEtWbYfkOkz3IFoIKXfHMOz3HUEISW8XjF6jGNY_DXaWRhK6mj8Y7OttroIBGwk7KSowJy1q4BWnghphHTvARUfal4qyW8HWwoo0aUfM_6UXQa0CWBpPEwDIiBxOdx1JnZJ1QcSIxnCV07WCv1YCFYCSN2jaIC_Ix0mVxY16tQ0ckMTZdV7P_WVqVVHB1rmbYUTTnwq2luA47IZt7ihPn91R35kJ7-uO4mVOfWD0CmSJPTTrVDqBnDZgV_MPWImH-ECEj0TY3FMky3KNcLu4u0wj6jnRdQXvZ-_nXONX5u-S4P0dOFsaZn1M4Nw.jpg",
-        "https://cdn4.telesco.pe/file/sP3UY7x-_ea4XbyFwW1Jv9a1VFslfadaOyetsjbB322FSB3ZJv8HnMPCvm-o6dfn9qAFYb3A6yzmsy_GUgrD0sKdvN7M3qpEhxa6AeEt3hthyTtPVriDPJEP3X5cH0-m2OUbJa9F0JZ3gedArZbjJywEDIZglCBag14shwZYzFhfnt8jr0c6lbAdgrTc0cW97xaVAmQ1HCCA9a0ykhaoKGVCvBWZg_2EN3H5k0p_J3uyIdAUTp2u0xS1W3o3r4Eq4FZAAx9BYFbuLL7A8DViUVmMVh7SZSBrkUDZ9recNU4JU01bIQrLisocRRSD4G1RK-6yGlnKhXjFU4DWxM3E7Q.jpg",
-        "https://cdn4.telesco.pe/file/ZQHEI0GrLXsrVtofv0n4JM1zgf-PIaRJY_rqP-R8NZzCtJWo2uFNTxpZ92vcFFzISrzxCOS4tUFiZ0BskkQaiCZZg-OXNP4ERbUB-P35K6gvbFYPgVvr-MdNdxYAQEgZ7h8dh2HC8DNZq9eBO7jyH3p7c8cJM3nGe33NxcVtFtgb_VvRBfbo-HW-QNur3lgXiOS_H5QuVgOK1MihYFG0e4odyTdzMaa6O8gWLM6DBmFK6bKPxGx6dION5j-ZJb_e6DAalxFz6x2K-bzRVy3Ul6cLILRFgHAgjBLo-9FQx2cLqHEVe3rQfo5pZVbXUk9SbGPmpdmX6KRnIn9TAT-m6w.jpg"
+        "https://cdn4.telesco.pe/file/TU3ae3_rMBu3POMSVxmuTCuTo1Tr3jm-E7InY5ebboJ4eLk20ozGGc4uyNTHTxAuxMH3cRTbmplJ4sBVjKnwhtoG0qijxicewb3C2Vb0PVkpxoaCGW_Di_-2CHAvrtrTPDOQU3FQUlkEequbA2nvXCWHASmNF_q4uZD5BKesz7dawR8rkf_B4XB3ibqBhAQsyQUGgj7Iyw5PgaIxcoq04wvxLBAmzvpJ_FqusGQ9KeaGKAdXBmKY_ZEUs1zx18Gv5s2Gnf8_IrBduaIGKOpfQGpw9PUD2hIdsLJv1NNodascpWE7uXbv4NB2CI2hiX6kSTyj5GrIVMLShRAHEDLDrg.jpg",
+        "https://cdn4.telesco.pe/file/UBlVOKPX6ULnCswo3cIkqJSEhOs9PVOtVuTWNV7gb70PWKtPf5U7-oA4RV7uLIAthd7S9FNY-N5XTUtw03XbMElHsk0RZMkRVTHjNT-MQvXVfm1J5UIWzBPscisZ_YJAf-gy3W0BjBJysjfTenlrZNULkLYtDDJNSctPTvoRKIh4XMZIZc-ZL_Yub-HdBAM4ELlB1oBKn_ak7b84oY0QgfXIX21yoGKBfDb1L8fwE_MBnmH4JwjKYRdAKNZBsQ_SDjclS-RF_53aQfQluYn5cZKe3he-YeAQ-pqhZDTYGfUZGPjJekE_9scy50KICG0yF3RaEa7igGos_AhBQj0JFA.jpg",
+        "https://cdn4.telesco.pe/file/F3bKLRTyNxT3D54Oyj-ez3o_Zbl-LnLe9CUzQlzzuVqXu5vhADU41-ooDBwCxxyYg3Qpce0dqeB-Ie1bUsphoPJ3qat2zOeoRoeNEV2AsvpeOG-7haGsDO0BsLOcZZbVQqFburKFWDUsenc02oHdAdGMj0KbsQujFjXyFuOCI_SZKajPLOAryyilhb5Weer9OlaHvEtIVqlSengehm2vtW1Sw8NbWvsXzD_bj4aF_Tisxd4lZwBuzh0eX8dI8XP00EVG20KKwLaYfSablexDmr2cR8jw45MjskPX5aEv9oZ0SrEYHCttuHSJAZLJA3TJOC1ILS6ZSgVUN9KZ03nvIw.jpg",
+        "https://cdn4.telesco.pe/file/N0Uoqkwsg9G1mPO5yf9oSZkJuvzhluUtFNEFxDEtaAxEfphIa3t2TKnlliYSwkAVWz5kn-qgWiT11wrs9tt-gFukkuSCblBQKx4KMK9vkX3wIV6CbxcUZZq3hv2lMp3RydG3fdcH0g_qq1lamGtdFdyL6MJU4fAUTbnHzDLP1iNU_YflHhcxzhnq13-t9Z4kJJ45KKbyQtC_YY9nNxhO2GSAE9_q4U_ZKsnBfdW_H7668gqJudWuhgYxVRspKs2a7p3VC_bCEBzYZtm6Y-ef8Ic9T6uW9fRYYR44-5TGy6Odk_KZV0_VL2ZBEtJalLq_n7Nj28YApAtytXoteQVGEA.jpg",
+        "https://cdn4.telesco.pe/file/C8aTxwjo6EVec_lhR3y_qYmdveeI4RuG1yvsYjGFbqeHukDMqXnFKYYek6CxV6H5T8WoyXyC_Ej9JH9n6NqOiSltuLsemkHWXssVyhcVSkvDTjhjaoUtMgKe1GdOJsk1mD6XCFZPyGax3ut2lA5eq6NDNLioDl2NUClkZTNpnT4PGMBxNPY4I_ruiqMyXH-pidtzDliOcqzXRlH3m444yhxF5hrwFiRyWl7Tt29KWWQVpnSUVFVyV_pybFq-m1o7SUX2UvHWsPAt1qsqkRgJ5TAzCBcmLP1OF_C6QiJUjIjc82-HPNXZHiIUBqgfjv9EBd7_FZSnXEjJCzkivgtkSg.jpg",
+        "https://cdn4.telesco.pe/file/EgDkMkf7luYg5Gq70ML4sdeLc2MD3OyPQPXcguk71taRG5eVSaejOeb9LaOLfw6iqfoxnKANzjN3ghoL25-OqViJe4xR6egw5s6Kv-Fqb18u9oKV3whvHTxeZAn29tTms9qnnxTluTXnM6WciLevcIE96jRcgMiboazNHrL8z8KsWMyb9YQ7KypOM5ixSh6ZTr47BbVnTKx6ttMEy4SQjfeerrnqFYqHhcnK7VKtnz6p9FLUuigYSrEypakjU82gU4Lc-G_6BBILOw1HmrNGEUdy6jqvyh8kqRVeReBKxEXjD0Hw4CkTTL2dB-t9TOeH-ee1b3pMxTeIf8En51VY7g.jpg",
+        "https://cdn4.telesco.pe/file/W2REpp5-WBVuoTgYNOejWtt9ri2y3Kiq48ytOQ5hmtdOMyATiZQhMZ4y2H8bZT4hCjQKiWokl0QS_Q2RvV4CmGMnyEqVdqSLSy6UmDDII8UtnSYTZ7OfI7PM3X6E98RTx-Tu1cg2cziK-bmREghDPrViiPuy7bDKUvgGhAZJMYCU6tCs51jSZRkytOLkDXNh8DLmMBprn8Mz7RnTFEHjLoDW1CvWpTepRaPAPkmbWkz9pjV0QNkbXEe1TLanT7E6CVVX13znMD1976TmaNhQi0rs_agBK6rU1yxaoSyxbtC2bZm-6_B-dioPmy2leCzspXo9ar_XsrkwSA8_oTO3FA.jpg",
+        "https://cdn4.telesco.pe/file/X3iijJ4qcpFKEoDcpHFRmpGSHzqVkjjU0my7HeABWJxaiyKTmKWqcd5JuKBBY2qKT-9Oi5t3KswpnSNT8RotAzaZFusevO16tfRguLYNDRQ47Q-5K10UkYE0U27Mjv-cHbAOHA1nSvFex_H-6YuC_UcKPOF0T5U6I-MSUl6pifpTBaf9ISVAQesDVXWjS-5KHfl-R4ibYHKUwh3W0SNsmiAHUvXqCfZgYPKa8pFot0-_f95aHi8ZwdUwQceOn0_J0rl_EffjS9vtNrtcRktJrWG57H8LMNBJ0VDcfCZ0i31rT4mctK3RVZudbuU0vMuSg4A3f_fWH19T4fMNV4aZBA.jpg"
       ]
     },
     {
