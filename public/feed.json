@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:36:47.427425+00:00",
+  "generatedAt": "2026-12-10T03:15:00.807454+00:00",
   "sources": [
     {
       "id": "telegram-bulotkaff",
@@ -7,8 +7,8 @@
       "title": "Telegram · @bulotkaff",
       "url": "https://t.me/bulotkaff",
       "status": "ok",
-      "message": "Загружено публикаций: 4",
-      "updatedAt": "2026-12-09T11:36:47.427425+00:00"
+      "message": "Загружено публикаций: 5",
+      "updatedAt": "2026-12-10T03:15:00.807454+00:00"
     },
     {
       "id": "vk-btsah",
@@ -20,6 +20,16 @@
     }
   ],
   "posts": [
+    {
+      "id": "telegram:bulotkaff/19077",
+      "sourceId": "telegram-bulotkaff",
+      "text": ".✦ ݁˖ Бинго читателя AU\nСпасибо, что читаете мои истории, ждёте продолжения, поддерживаете творчество и переживаете за героев вместе со мной. Именно благодаря вам хочется писать ещё больше.\n#бинго",
+      "url": "https://t.me/bulotkaff/19077",
+      "date": "2026-12-09T18:18:14+00:00",
+      "images": [
+        "https://cdn4.telesco.pe/file/cCssARuWva1fiEfXOcgsArYjeOQD8OuTZNZtDszDwCT-ZqCyMCpCoCsWmdCVTBeIG024NHV2eUfJ4lXzMjNggAeAnfBX5k51ZjYdNsdN_P-jjU6ri0GVq-b_6v-cZ2N9gMLpjkA_v-gwjTLjTb4npRP9M5pjU8K1W3Y8coQspIQjh0AUTcr6jCowtcKRN-PpICkxHoZ4eYP7OGHq0yX2qzJJYwt6Drp2MtKUOnCinWQ7kgkSFMf0gL1l_2MNH3uZQIlglDcwl0uFkZxtR7lUVZ-nQWRpS2f3GnUB_-rXM4og_Q5vIyHFh5tnH__KD3RbIlhwcZW3jxr-YuhmCvoIwA.jpg"
+      ]
+    },
     {
       "id": "telegram:bulotkaff/19070",
       "sourceId": "telegram-bulotkaff",
@@ -43,7 +53,7 @@
       "url": "https://t.me/bulotkaff/19068",
       "date": "2026-12-08T15:06:24+00:00",
       "images": [
-        "https://cdn4.telesco.pe/file/qcPkwC7ycWgqSJfOHnhJCmVP2aVJ4X3LNdN-h43NlIzqpyHGC5LLPzGeC5ocwMu59KYqxWpJRS-5hA3rrYLr5YwQ1fkquxz_kFzYEpNwyIlvX9tBUtns-aCYWDFZcSRAq8fbgbNax3gR_tHCmc9eVPLI6Hor0da0-uCcnZlgP-aZupKqYFkBg4oRdQ6jvkzrOh7wr7b_FQFz9JYAhxsIQp2FWqSEiUIp9OnX3W2s7VBEQX9xko95MKkfWhamJjRVTm53YEdxj3I7wToXrOE5xSN8B_uE8pc4L7VraasT-DLVIl5ZwAlPcLbfbt7HrImO2mzxIBp_Rcp3RRwSNHdXgQ.jpg"
+        "https://cdn4.telesco.pe/file/ienDSftJn7z7sy-azc6F5B6H552mEqnW8rmG41R0qT3h-t4WbemVZWD5Mg_5KIeq118seCau2bTdMp_9KjEKsyFDdFi2-_W6yMgpPpp2r5ZKOxgN8BevwkwS9BD9xAdfrGzpFt4Gt7yjOKUvQ_ypvQOuBQP7Phs054chZyBm9j-08FQgPqXOK7VojdITcf4-4oG4yhmkx7bu-62OjAdz_8zvjehnSMHSFm9mobS9ZQVhM2xRPySCp7tKuOvU5HS2wFg2fS8I-9maGvfOdhkjNS7ehJNABK3Eg_Q60nBqo37JdRbQytzH3mDwDxtaPijJaGJThFuYAYDGXYZ1Rh4hkQ.jpg"
       ]
     },
     {
@@ -53,8 +63,8 @@
       "url": "https://t.me/bulotkaff/19066",
       "date": "2026-12-08T14:04:51+00:00",
       "images": [
-        "https://cdn4.telesco.pe/file/HMYwQi6xUOyhE0cNxu9REIR0F1wjrI5Rn0BglXvf0wVJ_qBDKzUq-iukwDrYpuk-u0dgTlBHviWY3I-BDhjXeaRd608yid53n4bacsswwc5TjuGEqS8fY5OibHxAbbS9ej-PK_hOArS6lwbJHY6TiN_havZNtgxSkJ_-oxuIZ7m_VBB23ix9awIM2bh72F6ci8dslu-6uUtsVDULJw9mJ-PqxHEuRpIb2jUnafVK6gNF8o2hGvQDffkmvb15Wq52mJeG7Ap9O0SMcOcF5fzdoql4FS2M9gLshWUShZ1H46V8ih2ra6nsGhaYmOMcjBKFkS1z-l1xF-YonxrJyqIkXg.jpg",
-        "https://cdn4.telesco.pe/file/OiajTK_hA9WsRLP9Ui5grztwt82kQLQOnAzYuEEz1BZU2TCUne0iEkX3dTNi0eWoFoEfPQ2EFEAdUz2P3Xhls5YlLu24FaJ_m5vDj9BhVAoKXZN7_ftJcUeb6CWOjicS6NpbZogu9_SoWa-lkVNNVB3fIpFiIsSqggr0TsfLmEQjC2TOtXD8JUhZRgGSRG8QUu39P6sb2nqM_EtqdstLQIYCEpEVnVoFjSCJcBZwZeVqm-bNkyRxwxmHU7K8isXh67J1M_TuIJVYuQlMA_VAI-vrhsJ-tU3gNk8qhrPi_9wONXeNaDycLdD3MOxHGQoXqtM1ULp4xU_CKh3HbfYXWw.jpg"
+        "https://cdn4.telesco.pe/file/hHpdyokDSsIJfk3c9Ij93L5I556ESEzTmAm6CYUOP-dSNgOnbFkVjeJ0UTu2cgxi38gGTEOJCjOIJPV68gGa9btnYbxsS5Ey0fNVY0d84OWI5nhwrhFO76CCKoeTwaDLjGZaa8l-0RLGncZyLOrCDxBAh7eaGcdpk8BhS0l98xFYIUzt5OcrGgWNztaL45YiCccQwC90p-oixuoobk4nmDeQbqpeO-32JwegOSS8_Vl4ncWHiz9q9GJ4x5nB8WLkxNsYHO95o7gC0jz-zZQd5LDC1qg7Y16rw6cHVs5F_dvyrMJ_22BkN1xQ0v27VokUPcJEvZMvJyqq2Ycb2ovvKA.jpg",
+        "https://cdn4.telesco.pe/file/gK5loamK9SwhJ5JxdlWakoTxlk6u8VWGAe5b3cebC0hlop4UW43OEbglv8s22noDPmecX6oAc7gtdo1pvv_VoiFsEgJWQcZc7iNdOx7lKT402cOJfBWflUZJ2VoqLZ_V8dJzSRExILTiiaXiuzP3BpNujGk-BP-gFvzZczNEl_Sthh2Y4_epw3oTRP67nqHzq9fw-deS_71B9DLelhLfmzxHeDm6AM-gRkd9GaNsn41CIfVk7miBWlFS2dmgJRwvwyuVlmiO3h1a3ma19ScjPLbKMvxVsYy_uteH9UvGhEdPrmPp_t9Bdpxhsc-wvFKid_K4KPEjr5yHkyhgNbcqVQ.jpg"
       ]
     },
     {
