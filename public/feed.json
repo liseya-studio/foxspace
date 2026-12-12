@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:18:36.025154+00:00",
+  "generatedAt": "2026-12-12T09:42:36.410491+00:00",
   "sources": [
     {
       "id": "telegram-bulotkaff",
@@ -8,7 +8,7 @@
       "url": "https://t.me/bulotkaff",
       "status": "ok",
       "message": "Загружено публикаций: 3",
-      "updatedAt": "2026-12-11T15:18:36.025154+00:00"
+      "updatedAt": "2026-12-12T09:42:36.410491+00:00"
     },
     {
       "id": "vk-btsah",
@@ -20,6 +20,39 @@
     }
   ],
   "posts": [
+    {
+      "id": "telegram:bulotkaff/19127",
+      "sourceId": "telegram-bulotkaff",
+      "text": "#blood_on_subscription@bulotkaff\n「 06 」\n☾\nAU, в котором Чонгук — современный вампир, заказывающий кровь по подписке, а Юнги — человек, которого отец Чонгука прислал воспитать из сына достойного повелителя тьмы. Вот только Чонгук не хочет порабощать человечество, а Юнги вообще не хотел на эту работу.\n✦\n#kookyoon@bulotkaff\n#artau@bulotkaff",
+      "url": "https://t.me/bulotkaff/19127",
+      "date": "2026-12-12T05:21:52+00:00",
+      "images": [
+        "https://cdn4.telesco.pe/file/bq5LP_yZ7RtMDpBpVPp3qvYy6EAWflAFm5XowSPsy-iE6mV5XXWv-Cdgu9uM3kvMbM-sUrfdo1RTa82RAZVMi2XW_ZU9z0HlBixD--LD82riYEUzKnrRxzKSlaFkWTM_7ygfi_kEedtgKNrFw8lfne0olCf30yBtoDEoE-E4Mte97z9DbEYK72m5hWfCVYOrMMh-GiYUQW2bmFWEokEUFWQlsUKr69_bJ9O4QJB63P5bPHWI8s1cU6jeJBFH3pVZN_w1d-NL4TcYMMwIiL5fWbl7RdMIZ0k_sVNfOv6bQMk1GnzPnYpiqZq0FK6-Ee2aBuJI4R6_tyzkuTK8zpyCEw.jpg",
+        "https://cdn4.telesco.pe/file/Twqd0BeS5_pbFVDyAgKzaQC60bEMAjqsrNHS4zIOwzQ0JeZeGRfWXXctrViz3SDsp0gg7gvnxxYPbzl3cQiAN-KqXYI0mhfM9HzfuIIEHfcSvbsJpasvVoXqYNYcWIR9xcL16JOw9bpciD_RnJ3daZZtlJp51vHzuNp6wmiPNeMswwOyDtjn7aUaXMVb7e8ulEbO8ogIK_ewa7YHIPUX1miBuBlqdLWlMgbL_P0HiOBCw5OfR71vyM0d4yuhjS8gyf597jCeK-u8AR7Vse-atMVI19-8U0xvLPDdhD7FHpaxWYRvddZN5FGd6r_f0Z6AnkzbkYr32FhA6XKKIgTahw.jpg",
+        "https://cdn4.telesco.pe/file/VHG7aIia-2qHL98sPb90eont8TslYUUYvTbcJT3uOl0GRKFxMuaPPJ5lR26g70zhf2rp0waVtkypk9VaNtmRLDcmPDjmC9hM22T7KeDLQ-Zo-f7QJbDNDm3xZZPA-LV3S1DGyWJaNHyrWVnYAubIZtHvNpkaOu4dI5O4adsLrDfB3DraCP_nhzffbYXtHKh0Y8SXZqrXhM7FPtr2GJ48f4mEL4ZD7HcFH1Y9Z4aF9nl8BmsJOXSUIUQ4vRNQ-uWGJKOjVxTjluJjxRvwlcB9q_86pNBoE_uyNiEFlgKej5ZU60Is_r_3fZ3kKfirX04eG1BkO25kKRx1Hxd3Eoi7VA.jpg",
+        "https://cdn4.telesco.pe/file/Yu-ocmmLvUvhDilve7XaWPvajl0rCdHpfdy2Oy6gJ7dDgkenq_396aqLVryG12lgiB3cQ9mZgtf3DD5Ei1W3S29QhRN0R-81KADMG5W3ewVLl15eleR5dD5RPGczZfAnXJ2n83ieHEbAm-6BlQSLegMv1fCLxe4fzTtHRxrfGEqCimLrdauf1o-o-DwzBPhnF_pMqfbsAwbl2koUZKItsJvhnA_QZEf_-STeVg3FkmlX37N1pYGE_-UhVH_bNENJ7yOLZxJA3DdV05wlRbbZBUondL_LeiJKKOxC7Mp14Loug0LcZoqdDU1v4irGxpqYDpHi0-Npo5j0qXMNbxJN8g.jpg",
+        "https://cdn4.telesco.pe/file/agwACFSZssshUhEeaSgPYIU8urweDz4cTh5vtVtUJpp--IZVcr6hhUS6Q200v5qNij4I4pICOd7NxkneIDzJACuCsAm5U6oHgjsCpXJZUxq9UsIx9QlDDYuiq9Bu7Jrz9RHbtwmtJJbPGZx4382F7Bf3NTjBw2fjgac9x0RFuyWP0ZZh_94DO_QwLbH-4aC2ZQ85X6dy5N2Fjh9HJmukEbyjm2OnTH0yKoNv3XWcrZGA2C0wHGq07llkoC1D7wGNiyzGr0I_zU169c2zA4iiDL-pcXOgBT_5ousEmsbYEgi2trqVLCyAPC2EypXAKdi-JqT_OIWNbwzfS55jIg1UGg.jpg",
+        "https://cdn4.telesco.pe/file/tUzZ4e-ntM5DkSuyaLCBIawEtqm7vMZAydizIFzFeuZjc7PcUGqSXbsClkIpce3RQcB6mx0PKRT_B2_M-_taHiRf0ew0gc2Qv7GsL102PtAVk7UTDq75qFUHRcMN28yZkF_mamEdO8oS6AWUX2iVEe6cCyoLMkJdwRBtX6XJ4kJYYN3xha5ZCfOsJIbSHITjEB9Ar-l06E5ti5pygriihQuT27ZKijKeASLvj3-WnF4X4l5qDaQJhMCvNv00FxvD1KD-3_KFaS_MUqv0L6l2d5dcEDs9Xv7pEQm6YWK-jd82U6Y3SMuT7eG4ygUiKKFDm-VKzSTOPIvBCjXwp1yipA.jpg",
+        "https://cdn4.telesco.pe/file/tRdi1wV4Znkt690fO9WISU9ZFbavYRdGobI94VhJ-xFtfBYw8vhdO18VMm6_0b0-K7Yje9Cd3AKXT75wWriWTdrKKX6qazocSuSLfH8uNIS2chtkVAmDh3RtMAL4LrRxoYs9_YXbbecNSFYqB2wsfvenibxB_bnbqiOTF5hU4V9ggdJJnXSEMz1mGpxWIvtmAtB0poqpJ9Ro7RWLcziYmr2qJlyYT46LRYi7qibBQlNqVlSB0LsS16rYUe1W8nWSKEJFyaO5gcLef4SGOW2LECX810EwRzp5yFxed9NIB14-lA_UrNz2BBZnDkEacLAS9IccNbRM3KOK92VY47FIxQ.jpg",
+        "https://cdn4.telesco.pe/file/PGnl0E0iC2B9lV8lzV9MLGyJ7IN6DdGkLpsKOhOl_e6jtI5gLwlfCtttZxjXu4clEmbaXZgeO22e0jtBHv4UtMI_AIGACp8IortYIUOfFpeDNkthunLbL0IifYDPJu2Qr34t-K0dOVeiZchirgcyJjS2IAzsV9utM9aWG-drLkoaZu6_Kbq2lLCf4fbbLJpZBCatZHxbTwwIrJkP-S9kgcTLTgQf1QvHFxE26Pcsp2PSdaiZb68UeQgYiAwNaf47RYo6gzWAMpzYyLf-MU8tX9Je9FmxPwLT-4wRPdYIK1xOMM-pY0PXeA7ThpyjWJdtn6F3ePq2rdoEgMjQU6Rvcw.jpg",
+        "https://cdn4.telesco.pe/file/Q59tnBYilwsixPgXWOFlAWyYQ5IcHhatxgtvfwjdBf1bAIcXfOkTal0JjHFFBlioHeBB70CWPpsMx-agcGSJD4ZgYZ9S0Pq2OaUeD4FNWLABp36TkoCyNfui4jnmS8CSgaububvwBcNNwq5vZa-Rxl_d59nnyHIJfDyden8hQXZGLVmH17goecSZBG830lWkSWwlE4a34vIxBvSRFwTrK_g9O6WeF38AanFykZPyb4KdUGkjg27KWKWMUpVRYkKUinTDepepcf84YwTDBdLifW3YRY_KYyFUBmPFW24HWXWywjjKM2GWvFgjRvmL-gV9HOKUO0q1eHJ8-EYClhBR5g.jpg",
+        "https://cdn4.telesco.pe/file/nC7vsQ7bK_JctqRQ9Q0NmNNYzrG7XTVzMW2DOW-hUKM5PzAVPDWp5VM-VsVuFtZemaCEG93_k1MskSXZznHAGbJe17mGIZcIaBdV7X4uYSpINjVEE1a_Y_kHk-sPZ4qec-g9AP8vrZq_863YIQ7YMVkyXpdzD_383xcSfcoAgpTAuXeauka8bnSUE_C98h__J05VCYAhovPowIPIOhRRPJOhoqdcX5hkUq1qINbFMsKmNj_yZH-1ZKUtJrFcpUmeMPIE9ulpOwS9QSfZf8a_RlpNfUM2Eu1kor_14tGJSTqd0lXkGgB_br7ATzAvCv4UDrahqeBWSNOYDYtF32tAAw.jpg"
+      ]
+    },
+    {
+      "id": "telegram:bulotkaff/19122",
+      "sourceId": "telegram-bulotkaff",
+      "text": "#blood_on_subscription@bulotkaff\n「 05 」\n☾\nAU, в котором Чонгук — современный вампир, заказывающий кровь по подписке, а Юнги — человек, которого отец Чонгука прислал воспитать из сына достойного повелителя тьмы. Вот только Чонгук не хочет порабощать человечество, а Юнги вообще не хотел на эту работу.\n✦\n#kookyoon@bulotkaff\n#artau@bulotkaff",
+      "url": "https://t.me/bulotkaff/19122",
+      "date": "2026-12-12T05:21:42+00:00",
+      "images": [
+        "https://cdn4.telesco.pe/file/PRyn0MGaEbKmTXc2hcy3QX8lFKkJPHw59yutyyyK2rGjJ1bY9m-Vxp8htQm16bDCMC6mf7CGJP1FDH9QuYb0a1ojMUKlW9WglnqQN3cJWzJzrQiUBnTYs49By91u8bBCNUcyuTsXsvTyocGtFHqi1RWxb9vEKgeknVsZo79CRMINFt-G4aYvBf0Pxu8Oj-4KO60zNGfAEUGk6q9TbS3l7t_An89Gn2NlEpgs7ZXwQXPSVQK9ywlOAVk6ZnFaZVGF1Nqw3sO1OqP7j72albnMsCN5lcKJObN5dOWHqXTnkMjENDMa_vbb5_OeU6Pbi968AzR39SRuud3MPLvXMf0Ihw.jpg",
+        "https://cdn4.telesco.pe/file/PhGUcnjHIpxYIWPl_TDeWwS_h5LoGaQjBQP4Y-UcEyVnYVpFNOPPn9VKKwltQHC1ouAvkqm0qL1vR_f8ETHvpeTpg1oVhetWmSxKoLUDeRR4b0JSOA0IleY5OdL0XNqyHh837tGn7Haxj0m2lXTSzC5azNTgUNuOv7FlZdtjCLHB0e0G7LXu3awinjBEg_enz57hyP8dgCChKVEv1UefRkFSjAIrmJCcETQNEsPXgclEOBhvoqyu4maOKCz8b8QNScYQbPr7yGOET0Ucw0MeKNcRIXdLFPH1PlsvrL2US3a_OXwMrOfLp0b49W_rNWnOCbVkSFrNBX2qAzm_eRFqbA.jpg",
+        "https://cdn4.telesco.pe/file/rrNrRZug5IbyQkRJ_JR3iM6RhlZYu5DbXx4eXj8xiODgflo5321dyCPjY95qeEZG8JPWJjbS7qOogaUFcmq6O5bWcPszIUGYVv9kK9tqaaW5uI4R4P8g92yTpoikziU8f6zC_4oiuz3aMJdKzsHkPLf4fbEzk0XIX9x0In_COSrCk6Wzp0f7t_kDyfAaOFhx_cySRPBzJu3AkyWRzDjLIGSOk0kbln1cjNdGVlWheluOipIg4IC6pX-xW4Ax_cYed9co4IleXISDW_9sXZgcEqb9BTBZe83TWRgkKZPgkpJ2IiB6dIiN9c1NnpWxpWsReur1QG6ljOYL5GHQlqCJPw.jpg",
+        "https://cdn4.telesco.pe/file/TnTeGlgwf1RTwjRolDzS4dM49GT3vlCtZWeJtyuGdj8oWq9XaASzE06NLrxMqZRY_Ky1GQ2iOi57hNvHm5ozCkGKb42FDch7Ks57U2yELHHx37r83GDeowHhYruhlzj8Oyj4354XQHSMY3zOZSsCOb_Ic-enWiPz6lkbstmorMhoqF286d4qWeMY4mS5bkbgpCOVy6MDgcRnYx5sSBv2YvozaRO8MCSy6S-nuo_Thx_ntCs9inRdGcj4CcPbfVQ_rLmpiH1b9kLkZyCS6A6MWOOduoZemhxT8Bx4EkU6z9hh9JZuLEJTUf7N5TSXe5a_xupWPRxOQzMgHVxurYe6_g.jpg",
+        "https://cdn4.telesco.pe/file/dQEyEjRLFq2tYOckzo2rjWfIRBqDdsJEPR5hXidTMvdboFRmTna9sXAhEVJiOjiggD6bWWUwEegpslDNr58OiAww_tIk9W2DfcBQQn-UJIct43sLlpfO8tzVIl4Q3WCHy1V0V0CGpsnXddk_ThGlpo5Q-0wXCiacMLBRfqR9f7K2Rc042peQi8PfTApX0_L53g9FFgK2UUAKYJzDjF4kRtCI7UxLB_pNBnj3Ry1kDR39Ky6molRz_h3kL0et2YqdgB9OmYzZafa1yXfrB7vKne4u8hvH3URNwyIDNGUr02L5binlNpe33cN22et8-7Pq50fGw8sqhemtod_lNf37lQ.jpg"
+      ]
+    },
     {
       "id": "telegram:bulotkaff/19114",
       "sourceId": "telegram-bulotkaff",
@@ -35,40 +68,6 @@
         "https://cdn4.telesco.pe/file/L234cRJnmPAi-1aTkoisTqXORJHI_0YeyBgkGEiXK5m7wjXRqgff4he98bH2dDWNJtxt46qolfhPW89GOEKJYRiytahNYZbNUFtm1o87vciV8x45XjdMilql3ySvGPgE481wzgBMCQId99j6P_5zzWparul2MAE00UwzxW6AP4cLzFbB-9lAHf1n40jjnoJyn-fK94l1ZbtBiky8CzB9Gh97KRVO06xKhR-OE-irwovMx-MG87iAJTrVH3_KaUUOBxphCaOiSyUIo53hEL8HLF6aUhsWwvXCdOwvVhWs5YvKcyEQlbAMtjNw76XPYg5jWWKAhbDlrSDo1xiQ713OYQ.jpg",
         "https://cdn4.telesco.pe/file/E2aN2G86EiQ0HRtMD3gzBhi9al-VfgT3PwmfiHVyJRepddM6FIf_xq_g4DY6VHly-cMO2aNAcQRLVsVKr7WNQHxjtPjl_FJzaKvpTGWvnvYT_w9PavgZmbxYfbPvArKeSHoUXTK3EdBL10-sF3sqmffiZEdSLndDEBoYVFLoiAij6gx7kZMaLpELbCP_ibxB5oxghT0bs8q-DLstrEUAkOZ0RwTM0Hq6Ic9Vd8S1Bm35DBzWXPAyUa1p2dNXbJ1-oE1m0yvoKLuowbJW1UnjtyQUlg5e1h47DJpA6LxzMsEF9bVVHXHoVd0AgzhchKsT33bEL1ZcT_zaPTjF4VODdQ.jpg",
         "https://cdn4.telesco.pe/file/erL9jMhmJF9cy0iOBDqxshO_2AT3Dv6VxbP5s8PiQKhxGme_bkTtqEtPBN9BNroPvWr9HwkpDmJeC5J4ZKgCA8Hs3zFYyGY7AGey4NUQKTL5xRfs3jbV0d7aEtLGJ4D9_Lrys96HG9CT50DaHKTxzu-0J7jVOYjNHPSEKgBzS8TL4TqaaUvH1LWFUFKGEswyEauhRFiXY9G54v1xq9kL8qf0KDUY4b5YgFKfhbx4B2HseoUu41SC7QvAyT-8bCOno7BSj4R3c1OYWhFCwJYBwtI4gru9wsi-OKtLh6-Ak03aZxNSoKajRGTKuRkP3RJZTXzzJBwDvnQNRgFLKxt0DA.jpg"
-      ]
-    },
-    {
-      "id": "telegram:bulotkaff/19106",
-      "sourceId": "telegram-bulotkaff",
-      "text": "#девочка_с_сюрпризом@bulotkaff\n[56]\nAU, в котором Юнги — жуткий бабник, который меняет девушек как перчатки, и с одной из последних ему не везёт. Она оказывается мстительной и сначала пытается портить Мину жизнь странными слухами, а затем в итоге платит ведьме, чтобы на парня наложили порчу, и он почувствовал на себе, каково это, оказаться брошенным и использованным. На следующее утро он просыпается в женском теле.\n#au@bulotkaff\n#jimsu@bulotkaff",
-      "url": "https://t.me/bulotkaff/19106",
-      "date": "2026-12-11T11:30:21+00:00",
-      "images": [
-        "https://cdn4.telesco.pe/file/cAOWc8n6-CqCIQGDIJthvO54qfhoSsW7xOo9dj9uli5TeFL98qosJ2VW52M_s2_6zsILKWkic9apNtY3k-GVAzcGQc-6aaraJJiqgq2Vo21a3LMTjl7LRG_kkSysoXBZgvN6Q2UiBlOo6auFDymJbw7nYsVWsbXc-jsf-X3qtN14Qty29ClE8SsuOp3WSiITrDaKsaiB4uHN_p6962SDKzBkRzOCIE51Xbj-PfFoO47p8bgZSmapNlUwswOp5CVgtRltIJ9XgzWNrVh-2PtK-Tvf9ovl-TGYKkD2UazS9fV1a9OR4VTsz5WpZt8BVEo1b_uWTBvXiKKoupoJRetEBw.jpg",
-        "https://cdn4.telesco.pe/file/ZZ0UpI9yggGQ6dNYSwNI5CmiJzFMwQBt1eKZ7s9Fp9n6_nBZJqw00rTfzJN-XOfgKD8ySplrtvm2lVpAwZDK9CquNu0HiBnquP5vXCvDwR5XyCeQfAWRIRM_jayDFdCQ7f5WaIDZH7HdKc9qgYTcg5PbiezLkQSm_roJjU59okbHPsCBB5PTSGpsVgoM6bRT1gl8vO5euYgQHeWVByi567dirIv5vk0PXB89skqtQr2IPxTR2YKYcEr4KkbwaLXw9QHmVQcDrGtGYuo-FEbTBVfpKXmNa9fWNAPrPxbOanY8_viULnSSklZjDOd8O_fD3pSTNwMzOrq_nrXFkzvWBQ.jpg",
-        "https://cdn4.telesco.pe/file/ZE3Ssw-65A__8v2Chyqnig77ClH9HY-ra_jatBv6g6TchnsqRSfYZteFywpYFadR2U82rNIOvCvwGzCOR5p9IWPZos4yiD0qD8Mt4RuE0CXVn5uZwE1dV-DpizopoSyC4gl3hbnL6zn4rQLt747kL2sbOYTM_ODtMrqkaRBJnfOw9tX4XruqeS2pAlxMyBAhtqHYN8Q9whPQNFRrmbLK24KcXXhInRnkMYKIF0mfamH_ZVY7hu9APnm6C4mwmUk3nq0bh4Zth1WKmnx2Lb1kttuNRJMfmVKzFj83xYqT2ZXSMET0jBaoaCpy2orVdiG5rvYnQIVUVl7NCut8i8jTFg.jpg",
-        "https://cdn4.telesco.pe/file/TFSahHllu3Lyi-d4-lKNtAtFwIh01kaKCR_dtRCuHHWzVq3vPdo51J8bebRganbFe5nP--LpqrieNaOPo1QAXTDyR4YvW_Ur0IGRTKWjvvyf2BQZw7YvlFYGJT-ufdRIt_RnSP-2cdPfo6X8m7kNCCVsL32IX9JWoGdr1fJgZ4hghSUm2IVsSK8yzJJjPKN9EyVlVcIZda-DbuxQ0TISW84x0_skKo8dmmnJkfz_iHhNHkMcffhJMStPJjbLsCRR_J06W9O4_6WeZLh2tfWssyuY5ckZc5m5Khh3aLNLPn5jXwFKD9F3qLdOVBez0I1YYuGgTv1SeBZ_xux38F9Jng.jpg",
-        "https://cdn4.telesco.pe/file/FlY0YBSt7Qw6uw3BJSd8mMwC1vsech7PN9RS9fuCpJi7OdcehJR90z8_KqmAW_qnu1oRgVpA_13XxrzSwrShCgPKEvpwvZ9CTaDoN69EReAzz3PDRBBbL4mxv4iAFpJyYquYMS55DWpEuW5OIBMAJzIfkMq8HQ21_D0yfUHozGYyzkHDrwk9Ot1jMVuLhbR7FBGKY9Hgt389uBCSvfcX60jZsTcRUZCr_SEQc5GZ5nMLyQPoGRkcseFp0COibnd0oP2eMaWaNcAamjldNxDsOhv9A_GMGB8Xoss4hPBqBJheVFPgACpohIqrzZJR0Bqcx9zsk_fRI9e660SvxHoCmA.jpg",
-        "https://cdn4.telesco.pe/file/Vs2Tf6FOCRGwUjiUux27TVN2rwI3BIpH4EEpPjbu6v5MzVlS00FYgTzPjKTxg1yPlwYZfXMDJGZpcj2qspEoRAJrsiAr5gZOlvh3K_ANdC8tlp8llKcdvykvOuB2DqJX1LVVs9xp7gkoCNx74aPJBmMIRo_FfigCgLe6Rpx6911Sg9n_LmgN_yT4EF9vgPf6pRjdZDM9BFmo3NdXLDsPAwspTbK1NboZSLv3n4YoP3p2eyl0f5q3UZCtH7QCVJlPpdIDNJfHcBp2Zy-GpMM7DE74UEcIB2ltRa2s3R053NJt04BmMqLyR6kQGQYRd2OsbWCs3vXSoYahzsWHosESeA.jpg",
-        "https://cdn4.telesco.pe/file/buSWzN_K6NTb_s2jg--zjTJh3rXEUdnAM3xQDiEnUEaoIjHl1548EVw7Aui0tuB4vNmapRmFHOc_ucyuZ91Oezeey2z3O69lcmqWUxztHFtlWs3JMrYSDMAo5DRQysebNdCKJMO9rnXlocJhoaIjXGIX7W3O6VQXQyORalUPgbMQpGBbqDt4uAhPdSaybyOUlac4Ji08BOpMyyA8ZWVoU7Ie5WEHq2eP7dNVBa_l4JDE5VbVSFdYVOWN24W3G3F4nLRo9k5wda1gnhIn_Pqd_M1fJNSNRSm0Djz4Z2i9r2PVwtxr5KRsfzKh_fNZ4tPLL8EL40F1g5SFS6ky4soahw.jpg",
-        "https://cdn4.telesco.pe/file/KYEOsy-1Ge8EkIF3-3j6g6zsHF9GetC7_Abw6vprJD9Ts9jv4QrULpTUFPMSlU5bc422y0OC85ishshzwj2m3SfUdoBIpUHfaix7GHlZ0TIz5-uzY3ulAf-7STRcy_BwopM-EvnGw0x1L3dFWqVLQKeByaf7nY_0O1DMCtg9bnqxmQOy-65dSPe1cdwLYswDJVcZgxs6gL8Z2OArE42re0XpZWlwJkmRkl9nzaOiKxtfP6xKs9Cb2v4jvZENeNl3oETeJJBu61CK7D5zxJeIaDboH2Y6ixh4uKMmnAniXbgaFLbeeTOdwlmWU9AhXOA9jVUJGXaJlpD5Y7uno1Ckmg.jpg"
-      ]
-    },
-    {
-      "id": "telegram:bulotkaff/19098",
-      "sourceId": "telegram-bulotkaff",
-      "text": "#девочка_с_сюрпризом@bulotkaff\n[55]\nAU, в котором Юнги — жуткий бабник, который меняет девушек как перчатки, и с одной из последних ему не везёт. Она оказывается мстительной и сначала пытается портить Мину жизнь странными слухами, а затем в итоге платит ведьме, чтобы на парня наложили порчу, и он почувствовал на себе, каково это, оказаться брошенным и использованным. На следующее утро он просыпается в женском теле.\n#au@bulotkaff\n#jimsu@bulotkaff",
-      "url": "https://t.me/bulotkaff/19098",
-      "date": "2026-12-11T11:29:47+00:00",
-      "images": [
-        "https://cdn4.telesco.pe/file/Y-H9uQx1-mUfg2fWazor3JyhTuOzJMB10ptUMr1ZrATy7lIwOMWEuYPFaMExevWj6etdw7cfbxQKReZfy25baOdhnp1YUI-diu_UeFoq33sPl_kfWimSjR4FpZvsgaZjWbvZTsnHMd6kSLvrHeaCj9yddhynoG7WQDg_ZYc71vxHCZIU_VNMQj4HvlcUuWN_6xguNAT-GH0U6BG7fVJgg8ijOatYvGLzF4Yd68wQsp0Ry5zrkUBaHTJ2VJ1imI3BSRoYHyvE4FvLV28aaywEdA4Zvdkxo20CIryr20vMmfqmU6x_ShPMEiR1Mlka2zUmc1BEnLxTHUduQ-AZZwUo0A.jpg",
-        "https://cdn4.telesco.pe/file/QVS4leKHKP3UJ9whm3y7A1jmq9Fz9MCott2IHPlw9jAvnriVvUCUBuJgpneKPifxbypytcByfCpjDk_G6jCwmNBsbcW7JGuXIqkYYC_rt7adbnSGN1vifaACcHIJGT4YvTnxhSWNKjT0A2Ymrev53eKxn7H-5APAsLWToULRMcGt89wYl3pz9bUYEzUd8aMWlc5OTHKWm62Z-iPIz6c3m67zOlXxFrFKhK56WESCzbpXYmbJn-IAQW4G7gnQcc1apkco79Rctu0Ej1dOGiGjc-nTm17cVJwyqp_4xwp7nVhLCvAzI4VtP5gEmgFkiFuvbM4IW5gDCuXQZ-4a6OSPYQ.jpg",
-        "https://cdn4.telesco.pe/file/JCAZW5HufWD3hxYs9TxBpRY41SECy3Hi5BOkeIzV0fBF3oqt2sIfAp7I61nZyzMI1bVr4kYSy3ifYivrvSKQVbJNa9qDhvqbu1_1c-qYEPYHY-OWcfs62clI3BFfCqpQ7UQceBf1vibUVuJxlVsiGhOY7JYfSMmHUG5BgD7PL515Cl4JQzECAWKg4DDXx6kU7s9j6UF5A0kR7cLHxq_ZYsCmBvwfWxNTPgvL3IryRo3EfIr6NNNssTyvrfjo1cQmIe0kwcFPe3Tu4g5aqTzKCmPCE1bfBEYjyTc-9gNXatSYLCw5MDX91OrTAkRdwRWOKp1cwl3L0rPssMAYx62pxg.jpg",
-        "https://cdn4.telesco.pe/file/djlevfkyPcCczN5Gt6ttUqkWWlVfQYxYcpxmrobl3lEuZVM4SfnGnxNwliml_SMtVBjNsBGkBX0uKYpBcXGG4Q78rsDXKXHK0rWtf2Kk0hU0C7EWxv6Q30h2TtTD6ZenCh4A7BlqH1NXtipDqljtBpbrbD7jm57qfTQY2fCUA2F5EoGSKtuHpC4hDc_-Vx4nfaj1gQr007kTgREyZ0PZvMbQxZUQnViE5xX5twwGFyaqfy0mRaK7Q3k2WcUYZWBbnqq3Ku63tg-xMaQ-7iklu68Da8Rpa3TITGjPWT0WfUZk5GWHPADQ-e15PO5hSZqSrbKE_w0FAokOVrLoqZQjEw.jpg",
-        "https://cdn4.telesco.pe/file/bkJLLL6AsWksyS6uZ9QKoRdPzBFJnHJAAMnVMdcf4taD2eUrSRujRV3hES2iMZZvSZRdE4p51eVRVMgZaHGeoatimFoUrM37erk3iURoSkcJM5UACh3FT9I1JvVu51FhXK9Y74swfCPXpH1oCGIlwUAhYfT46A4cROPoSHN4TCMZNlza-p0tQwKRFdtHDVOWQtd_VbajwmsLiyHiMgZpdijnXUSGQ8xqlGkhUzNBD4gCpBUCAGF3UPqVINYKs4KLAwI8jE8700mdqPZ-U-KAfhd3NmgVCUnxUTwliSDz_t0MiBi3YXghmA-oN8nSk0Xwal_gvuKN3QQIr4Zer6DDJg.jpg",
-        "https://cdn4.telesco.pe/file/L-OKgt_zHOoNoQKDJK8twxoT13KqgbeVK4kqQ817de1_0pKTGG05UplA4crFxKNzyLiGirDuKq4psOAC5Qs8H5DFL9GPl9JF1Hb-AwHqbT90IOHc2yNOUBq13v-wI68QBUXk6ubi7SrvNVnRslVOUMhP11REz-i1IhT0SgxZNjZ31ko3emg4uEJ08PbxyHcSQRJEURNdaeqNmfzEV33VFAUlTQQFfVXZMo6pooVqv8Gv_K5YeXwcOl4_eZJvZj2aLtl3NKsLBU8nLYAowXY-7Rh3Zy3rgaQasFGs874518ysz3UYgzChTI274r1GHXdnDZgh-XZWbPzB6VWq1idJPw.jpg",
-        "https://cdn4.telesco.pe/file/JUtfpqRh3yJ9ORaPQ9bRdNqsAkbBLmmJMHsp5brSdvGTpHsXNMmxm60kGOkRqigHQ6mtfsYP6lcUhFFi3fEWZ6W_n187CRu17Iq3rcnjzuaMv2uZfPlYUTLBBwsZLOKAlCgC8Gp81wtAFtcYukuTAh1wJXT9A9tvdeGO-YDRYJNzTRxXy3GANz1-Fa49fEs-n0dasl-plYE7bjbalZsnZyv_5by85nJnycBlgxmk5Pdnf4wzcupUNB2oBXyuDDXpf-GVGPpbXqQKSDj7DCjwBJwBRIlGo4ZNZwdZnPlUgabVvbsjgNcCk2aCVskztY6DFgUTowAKTktriAq0wudgnA.jpg",
-        "https://cdn4.telesco.pe/file/gKbPTHjNKGLo3WCM4-LLEGsU2I3eZ3tvzsRaUJft8kLVzKloJE5TltLmn7itRGBn6I3n8apVG-15B7LDgQAxDZxsbjgehcCuyyd7yl8cXppMyf2ebdOSH6ZakehihdKeacm9F8IxNKvNKhzHUDl_hQw6IjerSlEWYG4EXn8SYRtl_BdeFcnV1JpfIvSmx5w6E1HOAYd3vgV8G3fLVI4Mau3w8nvpjmU5g-fbjVEmaULRXpJY5jWCoG3U1mbZzRirvN82oj_bE3DAubQDGkqUl8QcUG1kr9keIjVatJocGHS7TO3pg2KwRlOlw9FdrX8A7aVkjXqx2XScEVjE4I1aEg.jpg"
       ]
     }
   ]
